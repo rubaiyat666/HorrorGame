@@ -5,16 +5,16 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639326021651815182
-    m_Hash: 2448463085
+      ticks: 639326071463003725
+    m_Hash: 2074158593
   m_LockFileStatus:
     m_FilePath: G:/PortableGit/HorrorGame/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639326022991327494
-    m_Hash: 2847292598
+      ticks: 639326071685389575
+    m_Hash: 2039620344
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_PackageAssets:
@@ -2879,6 +2879,58 @@ m_PackageAssets:
       - name: com.unity.modules.subsystems
         version: 1.0.0
       keywords: []
+      registry:
+        id: 
+        name: 
+        url: 
+        scopes: []
+        isDefault: 0
+        capabilities: 0
+      hasRegistry: 0
+      hideInEditor: 1
+      entitlements:
+        isAllowed: 1
+      isAssetStorePackage: 0
+      datePublishedTicks: 0
+      documentationUrl: 
+      hasRepository: 0
+      repository:
+        type: 
+        url: 
+        revision: 
+        path: 
+    - packageId: com.daniel-geo.unityhackatime@https://github.com/daniel-geo/unity-hackatime.git#package
+      testable: 0
+      isDirectDependency: 1
+      version: 1.1.1
+      source: 5
+      resolvedPath: G:\PortableGit\HorrorGame\Library\PackageCache\com.daniel-geo.unityhackatime@5ac210a9a2
+      assetPath: Packages/com.daniel-geo.unityhackatime
+      name: com.daniel-geo.unityhackatime
+      displayName: Unity Hackatime
+      author:
+        name: Daniel George
+        email: 
+        url: 
+      category: Productivity
+      type: 
+      description: Hackatime plugin for Unity
+      status: 4
+      errors: []
+      versions:
+        all: []
+        compatible: []
+        verified: 
+      dependencies: []
+      resolvedDependencies: []
+      keywords:
+      - unity
+      - wakatime
+      - hackatime
+      - hackclub
+      - stats
+      - tracker
+      - programming
       registry:
         id: 
         name: 
